@@ -1,0 +1,3 @@
+# Linux toolchain project (bash test script, Makefile): keep LF line endings everywhere
+* text=auto eol=lf
+*.pdf binary

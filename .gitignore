@@ -1,0 +1,16 @@
+# Build outputs (dune promotes minigo.exe into this folder)
+_build/
+*.exe
+*.install
+/test
+*.s
+a.out
+out
+tests/split.ml
+tests/testfile-*
+
+# Course handout (published on the course's project page)
+mini-go-v1.pdf
+
+# Scratch files
+test.txt
