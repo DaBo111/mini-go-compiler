@@ -2,7 +2,7 @@
 
 A compiler from **Mini Go**, a small fragment of Go with integers, Booleans, strings, structs and pointers, to **x86-64 assembly**, written in OCaml.
 
-This was my course project for **CSC_52064 Compilation** at École Polytechnique (2025–26). The language and the project are specified on the [course's project page](https://www.enseignement.polytechnique.fr/informatique/CSC_52064/td/mini-go/index.html).
+This was my course project for **CSC_52064_EP Compilation** at École Polytechnique (2025–26). The language and the project are specified on the [course's project page](https://www.enseignement.polytechnique.fr/informatique/CSC_52064/td/mini-go/index.html).
 
 📄 [Report](Dat_compilation_report.pdf): the implementation choices that go beyond the specification.
 
